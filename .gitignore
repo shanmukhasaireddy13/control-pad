@@ -1,0 +1,17 @@
+# .NET build artifacts
+app/bin/
+app/obj/
+app/publish/
+*.user
+*.suo
+.vs/
+
+# Node / Vite / React artifacts
+website/node_modules/
+website/dist/
+website/.vite/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
